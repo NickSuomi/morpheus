@@ -25,7 +25,7 @@
     "oxlint": "1.64.0",
     "tsdown": "0.22.0",
     "typescript": "6.0.3",
-    "vitest": "4.1.6"
+    "vitest": "4.1.12"
   },
   "packageManager": "pnpm@11.2.2"
 }
