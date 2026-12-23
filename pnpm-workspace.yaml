@@ -15,3 +15,8 @@ onlyBuiltDependencies:
 
 overrides:
   "@morpheus/cli": link:packages/cli
+  "@effect/platform": 0.97.1
+  tinypool: 2.1.2
+  vite: 8.1.7
+  effect: 3.22.1
+  "@effect/cli>toml": 5.0.1

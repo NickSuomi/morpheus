@@ -23,11 +23,11 @@
     "@morpheus/adapters": "workspace:*",
     "@morpheus/core": "workspace:*",
     "@morpheus/runtime": "workspace:*",
-    "effect": "3.21.2"
+    "effect": "3.22.1"
   },
   "devDependencies": {
     "tsdown": "0.22.0",
     "typescript": "6.0.3",
-    "vitest": "4.1.6"
+    "vitest": "4.1.12"
   }
 }
